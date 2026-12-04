@@ -1,0 +1,19 @@
+### OS ###
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.iws
+*.ipr
+
+### VS Code ###
+.vscode/
+
+### Maven build output ###
+target/
+
+### Spring Initializr generated ###
+HELP.md
